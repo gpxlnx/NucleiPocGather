@@ -7095,6 +7095,7 @@
 ./poc/auth/keyring-plugin.yaml
 ./poc/auth/keyring-plugin_1.yaml
 ./poc/auth/keyring.yaml
+./poc/auth/keyrock.yaml
 ./poc/auth/keys-js.yaml
 ./poc/auth/keys-js_1.yaml
 ./poc/auth/keystore-load.yaml
@@ -11637,7 +11638,6 @@
 ./poc/auth/wc_product_author-39fb0499-9ab4-4a2f-b0db-ece86bcf4d42.yaml
 ./poc/auth/wc_product_author-9acc923b-f2c6-4fac-a75d-6097286fb9ae.yaml
 ./poc/auth/weak-password-complexity.yaml
-./poc/auth/weak-password-complexity_2.yaml
 ./poc/auth/weak-password-policy.yaml
 ./poc/auth/weaver-login-sessionkey.yaml
 ./poc/auth/weaver-login-sessionkey_1.yaml
@@ -15019,6 +15019,7 @@
 ./poc/cnvd/fanwei-Ecology-browser-sqli-CNVD-2023-12632.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yml
+./poc/cnvd/joomla-cnvd-2019-34135-rce.yaml
 ./poc/cnvd/metinfo-lfi-cnvd-2018-13393.yaml
 ./poc/cnvd/ruijie-eweb-rce-cnvd-2021-09650.yaml
 ./poc/cnvd/ruijie-uac-cnvd-2021-14536.yaml
@@ -141491,6 +141492,7 @@
 ./poc/cve/CVE-2026-109516-bot_for_telegram_on_woocommerce-1f6b73e0-c154-4bc4-90bc-0929053b77b0.yaml
 ./poc/cve/CVE-2026-109590-tour_booking_manager-2100f72a-ff75-4429-8dc6-be5b6e3c84cb.yaml
 ./poc/cve/CVE-2026-109592-desktop_mode-a62e499d-6520-4bad-963a-ff7619daa5f8.yaml
+./poc/cve/CVE-2026-109618.yaml
 ./poc/cve/CVE-2026-109684-ameliabooking-92663d4a-da6f-433b-afe9-13c6c17c69fa.yaml
 ./poc/cve/CVE-2026-109685-link_whisper-acfdda37-dfeb-41ef-b873-fdcd8c1417d1.yaml
 ./poc/cve/CVE-2026-109686-link_whisper-7cf65364-c728-43f7-82eb-4cd443bee938.yaml
@@ -164445,7 +164447,6 @@
 ./poc/ftp/java-ftp-proxy-detect.yaml
 ./poc/ftp/jd-ftp-detect.yaml
 ./poc/ftp/lanier-ftp-detect.yaml
-./poc/ftp/linux-anonymous-ftp-enabled.yaml
 ./poc/ftp/linux-anonymous-ftp-enabled_2.yaml
 ./poc/ftp/macosx-ftp-detect.yaml
 ./poc/ftp/mainwp-updraftplus-extension-d41d8cd98f00b204e9800998ecf8427e_1.yaml
@@ -164665,9 +164666,6 @@
 ./poc/fuzz/ai-fuzz-postgresql-oob.yaml
 ./poc/fuzz/ai-fuzz-rce-php-injection.yaml
 ./poc/fuzz/ai-fuzz-ssrf-dnslog.yaml
-./poc/fuzz/ai-fuzz-ssrf-header-injection.yaml
-./poc/fuzz/ai-fuzz-ssrf-localhost.yaml
-./poc/fuzz/ai-fuzz-ssrf-redirect.yaml
 ./poc/fuzz/ai-fuzz-xp-cmdshell-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-dirtree-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-fileexist-oob.yaml
@@ -164759,7 +164757,6 @@
 ./poc/fuzz/reewardius-xss-fuzz.yaml
 ./poc/fuzz/rfi-fuzz.yaml
 ./poc/fuzz/simple-fuzzing-rce.yaml
-./poc/fuzz/ssrf-fuzz.yaml
 ./poc/fuzz/ssrf-fuzz_1.yaml
 ./poc/fuzz/ssrf-fuzzer.yaml
 ./poc/fuzz/ssrf_fuzz.yaml
@@ -164783,7 +164780,6 @@
 ./poc/fuzz/xss-reflect-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss-reflect-preguicoso-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss_fuzzer.yaml
-./poc/fuzz/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/fuzz/xxe-fuzzing-body.yaml
 ./poc/gcloud/CVE-2022-2412-nktagcloud-d0e2ae5c-685d-4cf0-91e2-2f8620b2eb6b.yaml
 ./poc/gcloud/CVE-2024-29773-print_google_cloud_print_gcp_woocommerce-b7e599b1-20fb-4260-bdc3-ef0653719b26.yaml
@@ -165155,10 +165151,9 @@
 ./poc/gcloud/gcp-iam-service-roles-project-level.yaml
 ./poc/gcloud/gcp-object-listing.yaml
 ./poc/gcloud/gcp-phish.yaml
-./poc/gcloud/gcp-possible-ssrf.yaml
 ./poc/gcloud/gcp-service-account-11851.yaml
 ./poc/gcloud/gcp-service-account-7575.yaml
-./poc/gcloud/gcp-service-account-user-keys_2.yaml
+./poc/gcloud/gcp-service-account-user-keys.yaml
 ./poc/gcloud/gcp-service-account.yaml
 ./poc/gcloud/metadata-service-gcp.yaml
 ./poc/gcloud/nktagcloud-a8e6501893b16cbc2185c791f71d5631.yaml
@@ -169820,7 +169815,6 @@
 ./poc/joomla/fg_joomla_to_wordpress-ab87321b-d326-498d-9a75-44692258cae6.yaml
 ./poc/joomla/freejoomlas.yaml
 ./poc/joomla/joomla!.yaml
-./poc/joomla/joomla-cnvd-2019-34135-rce.yaml
 ./poc/joomla/joomla-com-booking-component.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370_2.yaml
@@ -210508,6 +210502,7 @@
 ./poc/other/dap-to-autoresponders-daar.yaml
 ./poc/other/dap_to_autoresponders_daar-3ff90774-f5f6-4d9c-9565-1cff31f9bec4.yaml
 ./poc/other/dapr_dashboard.yaml
+./poc/other/daptin.yaml
 ./poc/other/dar-8000-10_firmware.yaml
 ./poc/other/darcie-664bb5b2e3ae0182307d90c1010a7f68.yaml
 ./poc/other/darcie-83d162f9-32a9-4d03-845e-6fc9b8574fb5.yaml
@@ -244050,6 +244045,7 @@
 ./poc/other/phoenix-media-rename-f714cca61bab4bb703dd184fabde03ce.yaml
 ./poc/other/phoenix-media-rename.yaml
 ./poc/other/phoenix-media-rename_1.yaml
+./poc/other/phoenix.yaml
 ./poc/other/phoenix_media_rename-c9032d18-203b-42d5-93d3-2d18c49a00e1.yaml
 ./poc/other/phoenix_media_rename-d75d0f16-015b-49cd-a0d1-41e007fc7398.yaml
 ./poc/other/phonenumber.yaml
@@ -253710,6 +253706,7 @@
 ./poc/other/sensu-panel_1.yaml
 ./poc/other/sensu-panel_2.yaml
 ./poc/other/sensu-panel_3.yaml
+./poc/other/sensu_go.yaml
 ./poc/other/sentence_to_seo-add32c06-90d0-466f-b176-aaae55cf03fb.yaml
 ./poc/other/sentient-0728e7ac-2091-41de-90a0-e231c4b99ab0.yaml
 ./poc/other/sentient-5f9d660be3fc5cb62d14232deb8e59fa.yaml
@@ -295260,6 +295257,7 @@
 ./poc/sql_injection/powerpms-appgetuser-sqli.yaml
 ./poc/sql_injection/powerpms-forgotpassword-sqli.yaml
 ./poc/sql_injection/pqsql-wordflow.yaml
+./poc/sql_injection/prest-sqli-auth-bypass.yaml
 ./poc/sql_injection/prest-sqli-auth-bypass_1.yaml
 ./poc/sql_injection/prestashop-apmarketplace-sqli.yaml
 ./poc/sql_injection/prestashop-apmarketplace-sqli_1.yaml
@@ -295949,6 +295947,9 @@
 ./poc/ssrf/WebSphere-SSRF.yaml
 ./poc/ssrf/Weblogic_SSRF漏洞_CVE-2014-4210.yaml
 ./poc/ssrf/Wehsphere-SSRF.yaml
+./poc/ssrf/ai-fuzz-ssrf-header-injection.yaml
+./poc/ssrf/ai-fuzz-ssrf-localhost.yaml
+./poc/ssrf/ai-fuzz-ssrf-redirect.yaml
 ./poc/ssrf/ai-reverse-proxy-ssrf.yaml
 ./poc/ssrf/ai-ssrf-blind.yaml
 ./poc/ssrf/ai-ssrf-url-param.yaml
@@ -296021,6 +296022,7 @@
 ./poc/ssrf/firstline-blind-ssrf.yaml
 ./poc/ssrf/fxa-datastore-ssrf.yaml
 ./poc/ssrf/gateway-url-override-ssrf.yaml
+./poc/ssrf/gcp-possible-ssrf.yaml
 ./poc/ssrf/generic-ssrf.yaml
 ./poc/ssrf/gitlab-ssrf-cve-2021-22214.yaml
 ./poc/ssrf/gradio-image-ssrf.yaml
@@ -296100,6 +296102,7 @@
 ./poc/ssrf/openclaw-ssrf-proxy-bypass.yaml
 ./poc/ssrf/openfire-cve-2019-18394-ssrf.yaml
 ./poc/ssrf/owasp-top10-a10-ssrf-metadata-endpoint.yaml
+./poc/ssrf/poc-yaml-vmware-vcenter-ssrf.yaml
 ./poc/ssrf/podcast-generator-ssrf.yaml
 ./poc/ssrf/portal-api-ssrf.yaml
 ./poc/ssrf/portal-api-ssrf_1.yaml
@@ -296128,6 +296131,7 @@
 ./poc/ssrf/ssrf-cookie.yaml
 ./poc/ssrf/ssrf-dns-rebind.yaml
 ./poc/ssrf/ssrf-filestorage.yaml
+./poc/ssrf/ssrf-fuzz.yaml
 ./poc/ssrf/ssrf-header-injection.yaml
 ./poc/ssrf/ssrf-header.yaml
 ./poc/ssrf/ssrf-injection.yaml
@@ -296181,6 +296185,7 @@
 ./poc/ssrf/umbraco-base-ssrf.yaml
 ./poc/ssrf/umbraco-base-ssrf_1.yaml
 ./poc/ssrf/umbraco-base-ssrf_2_1.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11051_1.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11077.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11078.yaml
 ./poc/ssrf/w3c-total-cache-ssrf-11079.yaml
@@ -296236,6 +296241,7 @@
 ./poc/ssrf/xmlrpc-pingback-ssrf.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_1.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_2_1.yaml
+./poc/ssrf/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-query-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-search-ssrf.yaml
 ./poc/ssrf/xxe-via-path-ssrf.yaml
@@ -298698,7 +298704,6 @@
 ./poc/vmware/VmwareVcenter-Arbitrary-FileRead.yaml
 ./poc/vmware/custom-vmware-vsphere-file-read.yaml
 ./poc/vmware/kaue-xss-vmware-vcloud-director.yaml
-./poc/vmware/poc-yaml-vmware-vcenter-ssrf.yaml
 ./poc/vmware/vmware-airwatch-version-detect.yaml
 ./poc/vmware/vmware-airwatch-version-detect_2.yaml
 ./poc/vmware/vmware-aria-operations-for-logs.yaml
@@ -298848,7 +298853,6 @@
 ./poc/vmware/vmware-vcenter-provider-logo-ssrf.yaml
 ./poc/vmware/vmware-vcenter-provider-logo-url-ssrf.yml
 ./poc/vmware/vmware-vcenter-ssrf-11051.yaml
-./poc/vmware/vmware-vcenter-ssrf-11051_1.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052_1.yaml
 ./poc/vmware/vmware-vcenter-ssrf-11052_1_1_1.yaml
