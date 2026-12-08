@@ -5632,6 +5632,7 @@
 ./poc/auth/event_espresso_decaf-d55f10f3-5484-4b90-80da-3d91f409fe04.yaml
 ./poc/auth/event_espresso_free-39f12569-ff89-4c6b-afcf-a8c4421749cc.yaml
 ./poc/auth/event_espresso_free-aa14909c-58f6-40f1-af50-eb1a0d2333de.yaml
+./poc/auth/event_espresso_free-aa14909c-58f6-40f1-af50-eb1a0d2333de_1.yaml
 ./poc/auth/evercookie.yaml
 ./poc/auth/evercookie_3.yaml
 ./poc/auth/exacqvision-default-credentials.yaml
@@ -13719,7 +13720,6 @@
 ./poc/backup/veeam-backup-azure-panel_4.yaml
 ./poc/backup/veeam-backup-azure-panel_7.yaml
 ./poc/backup/veeam-backup-gcp.yaml
-./poc/backup/veeam-backup-gcp_2.yaml
 ./poc/backup/veeam-backup-manager-login_1.yaml
 ./poc/backup/veeam-backup-manager-login_2.yaml
 ./poc/backup/velero-backup-api-anonymous.yaml
@@ -15034,6 +15034,7 @@
 ./poc/cnvd/fanwei-Ecology-browser-sqli-CNVD-2023-12632.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yaml
 ./poc/cnvd/h5s-video-platform-cnvd-2020-67113-unauth.yml
+./poc/cnvd/joomla-cnvd-2019-34135-rce.yaml
 ./poc/cnvd/metinfo-lfi-cnvd-2018-13393.yaml
 ./poc/cnvd/ruijie-eweb-rce-cnvd-2021-09650.yaml
 ./poc/cnvd/ruijie-uac-cnvd-2021-14536.yaml
@@ -17332,6 +17333,7 @@
 ./poc/cve/CVE-2004-2687_7.yaml
 ./poc/cve/CVE-2004-2687_8.yaml
 ./poc/cve/CVE-2004-2687_9.yaml
+./poc/cve/CVE-2005-0850.yaml
 ./poc/cve/CVE-2005-0850_1.yaml
 ./poc/cve/CVE-2005-0850_10.yaml
 ./poc/cve/CVE-2005-0850_11.yaml
@@ -31080,6 +31082,7 @@
 ./poc/cve/CVE-2014-1750.yaml
 ./poc/cve/CVE-2014-1750_1.yaml
 ./poc/cve/CVE-2014-1750_3.yaml
+./poc/cve/CVE-2014-1841.yaml
 ./poc/cve/CVE-2014-1841_1.yaml
 ./poc/cve/CVE-2014-1841_10.yaml
 ./poc/cve/CVE-2014-1841_11.yaml
@@ -31135,6 +31138,7 @@
 ./poc/cve/CVE-2014-1842_7.yaml
 ./poc/cve/CVE-2014-1842_8.yaml
 ./poc/cve/CVE-2014-1842_9.yaml
+./poc/cve/CVE-2014-1843.yaml
 ./poc/cve/CVE-2014-1843_1.yaml
 ./poc/cve/CVE-2014-1843_10.yaml
 ./poc/cve/CVE-2014-1843_11.yaml
@@ -42473,6 +42477,7 @@
 ./poc/cve/CVE-2016-8735_2.yaml
 ./poc/cve/CVE-2016-8735_3.yaml
 ./poc/cve/CVE-2016-8735_4.yaml
+./poc/cve/CVE-2016-8870.yaml
 ./poc/cve/CVE-2016-9263-27497d8965222c35f38108456e98b280.yaml
 ./poc/cve/CVE-2016-9263.yaml
 ./poc/cve/CVE-2016-9263_1.yaml
@@ -43447,6 +43452,7 @@
 ./poc/cve/CVE-2017-17731_2.yaml
 ./poc/cve/CVE-2017-17731_3.yaml
 ./poc/cve/CVE-2017-17731_4.yaml
+./poc/cve/CVE-2017-17733.yaml
 ./poc/cve/CVE-2017-17736.yaml
 ./poc/cve/CVE-2017-17736_1.yaml
 ./poc/cve/CVE-2017-17736_2.yaml
@@ -52603,6 +52609,7 @@
 ./poc/cve/CVE-2020-24794.yaml
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
+./poc/cve/CVE-2020-24900.yaml
 ./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
@@ -61338,6 +61345,7 @@
 ./poc/cve/CVE-2021-3019_2.yaml
 ./poc/cve/CVE-2021-3019_4.yaml
 ./poc/cve/CVE-2021-3019_5.yaml
+./poc/cve/CVE-2021-30203.yaml
 ./poc/cve/CVE-2021-30213.yaml
 ./poc/cve/CVE-2021-30213_1.yaml
 ./poc/cve/CVE-2021-30213_2.yaml
@@ -61563,6 +61571,7 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
+./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6137.yaml
@@ -90036,9 +90045,11 @@
 ./poc/cve/CVE-2023-40748.yaml
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
+./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
 ./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
+./poc/cve/CVE-2023-40752.yaml
 ./poc/cve/CVE-2023-40752_1.yaml
 ./poc/cve/CVE-2023-40753.yaml
 ./poc/cve/CVE-2023-40753_1.yaml
@@ -111177,6 +111188,7 @@
 ./poc/cve/CVE-2024-32961.yaml
 ./poc/cve/CVE-2024-32964.yaml
 ./poc/cve/CVE-2024-32964_1.yaml
+./poc/cve/CVE-2024-32982.yaml
 ./poc/cve/CVE-2024-3300.yaml
 ./poc/cve/CVE-2024-3307-9ad0b1e1268a5981c95762aef04ff701.yaml
 ./poc/cve/CVE-2024-3307-ht_mega_for_elementor-c8452e54-7a81-4921-b531-8cb3b0953dab.yaml
@@ -129581,6 +129593,7 @@
 ./poc/cve/CVE-2025-25257.yaml
 ./poc/cve/CVE-2025-2526-streamit-057abffb-1c52-49ca-8791-ca44f0c5a011.yaml
 ./poc/cve/CVE-2025-2526.yaml
+./poc/cve/CVE-2025-25291.yaml
 ./poc/cve/CVE-2025-25296.yaml
 ./poc/cve/CVE-2025-2537-auto_thickbox-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
 ./poc/cve/CVE-2025-2537-nextgen_gallery-59ea7390-3587-4fce-b267-bf525dbe3e27.yaml
@@ -135209,7 +135222,7 @@
 ./poc/cve/CVE-2025-4775-ajax_load_more-614bdce2-bd87-4516-b1a5-028ffc08b238.yaml
 ./poc/cve/CVE-2025-4775.yaml
 ./poc/cve/CVE-2025-4776-phlox-a49f8150-a27d-4801-8923-31af335c3cbd.yaml
-./poc/cve/CVE-2025-47783_2.yaml
+./poc/cve/CVE-2025-47783.yaml
 ./poc/cve/CVE-2025-47812.yaml
 ./poc/cve/CVE-2025-47813.yaml
 ./poc/cve/CVE-2025-4783-exclusive_addons_for_elementor-ec41956f-eefc-4c8b-ade1-2a3a0f3d86df.yaml
@@ -141682,6 +141695,7 @@
 ./poc/cve/CVE-2026-109988-woo_custom_product_addons-99c24e6f-396a-45bd-b16e-cb3b30aff25c.yaml
 ./poc/cve/CVE-2026-109989-themify_popup-da003985-7fb2-4f5b-bb70-6ec3578ef3e8.yaml
 ./poc/cve/CVE-2026-109990-flying_scripts-0ddc518c-02a0-46a5-93e9-0d92a045b35b.yaml
+./poc/cve/CVE-2026-109991.yaml
 ./poc/cve/CVE-2026-109995-acf_views-57ccea1b-d579-444e-a7e6-ae1ed218ea59.yaml
 ./poc/cve/CVE-2026-109996-lastudio_element_kit-ed15f398-ef36-47b2-96ed-e925bd75febd.yaml
 ./poc/cve/CVE-2026-109997-ninja_forms-54da4deb-e50c-478d-ab99-222c5573a036.yaml
@@ -142308,6 +142322,7 @@
 ./poc/cve/CVE-2026-116763-litespeed_cache-99f876e0-8f13-468b-b5fa-ca61e3cf57b4.yaml
 ./poc/cve/CVE-2026-116764-gdpr_framework-0e04e638-b544-4141-9fe2-43fcf73d5aee.yaml
 ./poc/cve/CVE-2026-116771-uni_woo_custom_product_options-f5f6d214-b716-4b2a-bf28-b9449d9c1129.yaml
+./poc/cve/CVE-2026-116779.yaml
 ./poc/cve/CVE-2026-116817.yaml
 ./poc/cve/CVE-2026-116847-mangboard-217893b9-c5cb-43ff-899f-23d8da931044.yaml
 ./poc/cve/CVE-2026-116848-the_plus_addons_for_elementor_page_builder-2d5fa131-20ae-41f6-b7cd-51c8ddcbb735.yaml
@@ -144058,6 +144073,7 @@
 ./poc/cve/CVE-2026-13611-kivicare_clinic_management_system-05e1d30e-441b-44e2-a89b-eba905384673.yaml
 ./poc/cve/CVE-2026-136112-shipment_tracker_for_woocommerce-0d44c7a7-0f86-4f4d-95aa-1aa3c5665b71.yaml
 ./poc/cve/CVE-2026-136113-cleverpay_gateway-dc313970-24c8-44df-baf1-35351dc66da3.yaml
+./poc/cve/CVE-2026-136113.yaml
 ./poc/cve/CVE-2026-136114-vikbooking-1f1552ad-c3e7-466f-904b-4533cb5665a6.yaml
 ./poc/cve/CVE-2026-136115-expresstechsoftwares_memberpress_discord_add_on-2da2f436-1b6d-4475-976c-8db187608491.yaml
 ./poc/cve/CVE-2026-136116-solid_affiliate-fcaf666f-9c9b-41e6-8c38-d808fb0ee503.yaml
@@ -146795,6 +146811,7 @@
 ./poc/cve/CVE-2026-32596.yaml
 ./poc/cve/CVE-2026-32596_5.yaml
 ./poc/cve/CVE-2026-32609.yaml
+./poc/cve/CVE-2026-32760.yaml
 ./poc/cve/CVE-2026-32767.yaml
 ./poc/cve/CVE-2026-3279-enable_jquery_migrate_helper-1a74d5f4-1dd8-4d49-b4ce-8ba7ac9cbcc7.yaml
 ./poc/cve/CVE-2026-32834-easy_paypal_events_tickets-9734a4e0-04f9-478e-9bb9-5127671bf8f6.yaml
@@ -148336,6 +148353,7 @@
 ./poc/cve/CVE-2026-56060-woocommerce_delivery_notes-f8cd9f1a-84e5-432f-a07d-f5941b8d9dda.yaml
 ./poc/cve/CVE-2026-56061-subscriptions_for_woocommerce-395692e0-b165-46a2-a15c-059e9f7d2ac2.yaml
 ./poc/cve/CVE-2026-56062-quotes_llama-e64bb998-277c-4e83-892f-dc9cd74a11e6.yaml
+./poc/cve/CVE-2026-56062.yaml
 ./poc/cve/CVE-2026-56063-block_for_mailchimp-166dfe2c-6efd-48ad-bbcd-e3dc0e9ede05.yaml
 ./poc/cve/CVE-2026-56064-tourfic-e7f17136-d285-4ecf-990f-66af04b5bcf9.yaml
 ./poc/cve/CVE-2026-56065-doofinder_for_woocommerce-605f53af-42d6-472f-bd5f-d144298d0225.yaml
@@ -149859,6 +149877,7 @@
 ./poc/cve/CVE-2026-80072-user_registration-ba40115a-4a77-4b71-8f76-734e8db90d1b.yaml
 ./poc/cve/CVE-2026-80099.yaml
 ./poc/cve/CVE-2026-80188-buddyboss_addons-9cb4a3f2-af99-473d-b70e-1ea1afca23ff.yaml
+./poc/cve/CVE-2026-80325.yaml
 ./poc/cve/CVE-2026-80333-solace_extra-f285a5a9-2751-4fa7-8ef4-455128e1e17a.yaml
 ./poc/cve/CVE-2026-80338-cmb2-2d4df161-ea68-4041-8db5-ed77ea917280.yaml
 ./poc/cve/CVE-2026-80339-woo_stripe_payment-66a2ce68-9584-4d08-bc21-5b77a991f243.yaml
@@ -150342,6 +150361,7 @@
 ./poc/cve/CVE-2026-86311-photo_gallery-0238c125-7b1e-4f01-a991-4583e872e3ff.yaml
 ./poc/cve/CVE-2026-86406-user_registration-ae8c1d8e-8a87-4dd8-b7f5-c6655d3f6451.yaml
 ./poc/cve/CVE-2026-86407-user_registration-ccbf971e-9181-4a0c-88a4-efe8634c7b5c.yaml
+./poc/cve/CVE-2026-86426.yaml
 ./poc/cve/CVE-2026-86444-learnpress-ef089712-f717-4023-a0e4-d7924c904aa3.yaml
 ./poc/cve/CVE-2026-86445-learnpress-6d3aff16-73f0-4c1a-9838-6fd6ec69a39f.yaml
 ./poc/cve/CVE-2026-86446-learnpress-b1282482-3b41-423a-bff5-a82471fafc23.yaml
@@ -159127,6 +159147,7 @@
 ./poc/detect/celebrus-detect_9.yaml
 ./poc/detect/centreon-detect-877.yaml
 ./poc/detect/centreon-detect.yaml
+./poc/detect/cerberus-ftp-ssh-detect.yaml
 ./poc/detect/cgit-detect.yaml
 ./poc/detect/changedetection-panel.yaml
 ./poc/detect/changedetection-unauth_1.yaml
@@ -159291,6 +159312,7 @@
 ./poc/detect/cookie-consent-detection_3.yaml
 ./poc/detect/cookie-detect.yaml
 ./poc/detect/cookie-weak-secret-detection.yaml
+./poc/detect/coreftp-ssh-detect.yaml
 ./poc/detect/corero-logo-detect.yaml
 ./poc/detect/coroot-detect.yaml
 ./poc/detect/couchdb-detect.yaml
@@ -160597,6 +160619,7 @@
 ./poc/detect/lexmark-detect.yaml
 ./poc/detect/librebooking-detect.yaml
 ./poc/detect/libretime-detect.yaml
+./poc/detect/libssh-detect.yaml
 ./poc/detect/liferay-portal-detect-1.yaml
 ./poc/detect/liferay-portal-detect-2.yaml
 ./poc/detect/liferay-portal-detect-8621.yaml
@@ -165311,6 +165334,10 @@
 ./poc/fuzz/ai-fuzz-oracle-oob.yaml
 ./poc/fuzz/ai-fuzz-postgresql-oob.yaml
 ./poc/fuzz/ai-fuzz-rce-php-injection.yaml
+./poc/fuzz/ai-fuzz-ssrf-dnslog.yaml
+./poc/fuzz/ai-fuzz-ssrf-header-injection.yaml
+./poc/fuzz/ai-fuzz-ssrf-localhost.yaml
+./poc/fuzz/ai-fuzz-ssrf-redirect.yaml
 ./poc/fuzz/ai-fuzz-xp-cmdshell-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-dirtree-oob.yaml
 ./poc/fuzz/ai-fuzz-xp-fileexist-oob.yaml
@@ -165403,6 +165430,8 @@
 ./poc/fuzz/rfi-fuzz.yaml
 ./poc/fuzz/simple-fuzzing-rce.yaml
 ./poc/fuzz/ssrf-fuzz_1.yaml
+./poc/fuzz/ssrf-fuzzer.yaml
+./poc/fuzz/ssrf_fuzz.yaml
 ./poc/fuzz/ssti-fuzz.yaml
 ./poc/fuzz/swagger-xss-fuzzing.yaml
 ./poc/fuzz/waf-fuzz.yaml
@@ -165423,6 +165452,7 @@
 ./poc/fuzz/xss-reflect-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss-reflect-preguicoso-fuzzer-erickfernandox.yaml
 ./poc/fuzz/xss_fuzzer.yaml
+./poc/fuzz/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/fuzz/xxe-fuzzing-body.yaml
 ./poc/gcloud/CVE-2022-2412-nktagcloud-d0e2ae5c-685d-4cf0-91e2-2f8620b2eb6b.yaml
 ./poc/gcloud/CVE-2024-29773-print_google_cloud_print_gcp_woocommerce-b7e599b1-20fb-4260-bdc3-ef0653719b26.yaml
@@ -165824,6 +165854,7 @@
 ./poc/gcloud/springcloud-cve-2019-3799.yml
 ./poc/gcloud/springcloud-function-spel-rce.yaml
 ./poc/gcloud/veeam-backup-gcp_1.yaml
+./poc/gcloud/veeam-backup-gcp_2.yaml
 ./poc/gcloud/vehiclemonitoringcloudplatform.yaml
 ./poc/gcloud/xc_woo_google_cloud_print-6f593dce-4b56-46c0-becd-75fd16f165a8.yaml
 ./poc/git/Git logs found.yaml
@@ -170464,7 +170495,6 @@
 ./poc/joomla/fg_joomla_to_wordpress-ab87321b-d326-498d-9a75-44692258cae6.yaml
 ./poc/joomla/freejoomlas.yaml
 ./poc/joomla/joomla!.yaml
-./poc/joomla/joomla-cnvd-2019-34135-rce.yaml
 ./poc/joomla/joomla-com-booking-component.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370.yaml
 ./poc/joomla/joomla-com-fabrik-lfi-8370_2.yaml
@@ -296846,10 +296876,6 @@
 ./poc/ssrf/WebSphere-SSRF.yaml
 ./poc/ssrf/Weblogic_SSRF漏洞_CVE-2014-4210.yaml
 ./poc/ssrf/Wehsphere-SSRF.yaml
-./poc/ssrf/ai-fuzz-ssrf-dnslog.yaml
-./poc/ssrf/ai-fuzz-ssrf-header-injection.yaml
-./poc/ssrf/ai-fuzz-ssrf-localhost.yaml
-./poc/ssrf/ai-fuzz-ssrf-redirect.yaml
 ./poc/ssrf/ai-reverse-proxy-ssrf.yaml
 ./poc/ssrf/ai-ssrf-blind.yaml
 ./poc/ssrf/ai-ssrf-url-param.yaml
@@ -297002,6 +297028,7 @@
 ./poc/ssrf/openclaw-ssrf-proxy-bypass.yaml
 ./poc/ssrf/openfire-cve-2019-18394-ssrf.yaml
 ./poc/ssrf/owasp-top10-a10-ssrf-metadata-endpoint.yaml
+./poc/ssrf/poc-yaml-vmware-vcenter-ssrf.yaml
 ./poc/ssrf/podcast-generator-ssrf.yaml
 ./poc/ssrf/portal-api-ssrf.yaml
 ./poc/ssrf/portal-api-ssrf_1.yaml
@@ -297031,7 +297058,6 @@
 ./poc/ssrf/ssrf-dns-rebind.yaml
 ./poc/ssrf/ssrf-filestorage.yaml
 ./poc/ssrf/ssrf-fuzz.yaml
-./poc/ssrf/ssrf-fuzzer.yaml
 ./poc/ssrf/ssrf-header-injection.yaml
 ./poc/ssrf/ssrf-header.yaml
 ./poc/ssrf/ssrf-injection.yaml
@@ -297064,7 +297090,6 @@
 ./poc/ssrf/ssrfPost.yaml
 ./poc/ssrf/ssrfPost_1.yaml
 ./poc/ssrf/ssrf_1.yaml
-./poc/ssrf/ssrf_fuzz.yaml
 ./poc/ssrf/ssrf_nagli.yaml
 ./poc/ssrf/targa-camera-ssrf-10656.yaml
 ./poc/ssrf/targa-camera-ssrf-10657.yaml
@@ -297086,6 +297111,10 @@
 ./poc/ssrf/umbraco-base-ssrf.yaml
 ./poc/ssrf/umbraco-base-ssrf_1.yaml
 ./poc/ssrf/umbraco-base-ssrf_2_1.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11051.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11051_1.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11052.yaml
+./poc/ssrf/vmware-vcenter-ssrf-11052_1.yaml
 ./poc/ssrf/vmware-vcenter-ssrf-11052_1_1_1.yaml
 ./poc/ssrf/vmware-vcenter-ssrf-11053.yaml
 ./poc/ssrf/vmware-vcenter-ssrf.yaml
@@ -297145,7 +297174,6 @@
 ./poc/ssrf/xmlrpc-pingback-ssrf.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_1.yaml
 ./poc/ssrf/xmlrpc-pingback-ssrf_2_1.yaml
-./poc/ssrf/xxe-data-exf-fuzz-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-query-ssrf.yaml
 ./poc/ssrf/xxe-data-exf-search-ssrf.yaml
 ./poc/ssrf/xxe-via-path-ssrf.yaml
@@ -299611,7 +299639,6 @@
 ./poc/vmware/VmwareVcenter-Arbitrary-FileRead.yaml
 ./poc/vmware/custom-vmware-vsphere-file-read.yaml
 ./poc/vmware/kaue-xss-vmware-vcloud-director.yaml
-./poc/vmware/poc-yaml-vmware-vcenter-ssrf.yaml
 ./poc/vmware/vmware-airwatch-version-detect.yaml
 ./poc/vmware/vmware-airwatch-version-detect_2.yaml
 ./poc/vmware/vmware-aria-operations-for-logs.yaml
@@ -299760,10 +299787,6 @@
 ./poc/vmware/vmware-vcenter-log4j-rce.yaml
 ./poc/vmware/vmware-vcenter-provider-logo-ssrf.yaml
 ./poc/vmware/vmware-vcenter-provider-logo-url-ssrf.yml
-./poc/vmware/vmware-vcenter-ssrf-11051.yaml
-./poc/vmware/vmware-vcenter-ssrf-11051_1.yaml
-./poc/vmware/vmware-vcenter-ssrf-11052.yaml
-./poc/vmware/vmware-vcenter-ssrf-11052_1.yaml
 ./poc/vmware/vmware-vcenter-unauthorized-rce-cve-2021-21972.yaml
 ./poc/vmware/vmware-vcenter-vib-readfile.yml
 ./poc/vmware/vmware-vcenter.yaml
@@ -308601,7 +308624,10 @@
 ./poc/wordpress/CVE-2026-82223-wp_event_solution-90408242-562b-4dd7-aa65-eeeb60da178c.yaml
 ./poc/wordpress/CVE-2026-82224-slicewp-3a0ef5d4-2bea-4e7f-9c18-9a06d30e18f5.yaml
 ./poc/wordpress/CVE-2026-82227-wpbulky_wp_bulk_edit_post_types-4063a82c-82e9-4d25-b252-5d617bddd042.yaml
+./poc/wordpress/CVE-2026-8277-wpdatatables-b24169f5-8f41-46e3-8528-905d6fb864b8.yaml
 ./poc/wordpress/CVE-2026-82844-wpforms_lite-8aee568b-13f9-41ec-948d-ed4f9953c366.yaml
+./poc/wordpress/CVE-2026-8294-wpdatatables-ef3263ce-1b0b-4b83-b5bf-f2c50a94cd94.yaml
+./poc/wordpress/CVE-2026-8322-wpdatatables-35d37264-d5fc-4853-9076-8a02ff88954c.yaml
 ./poc/wordpress/CVE-2026-83533-wp_express_checkout-9a860fc9-3ee6-4eb6-9cb3-a14e5de5bb3b.yaml
 ./poc/wordpress/CVE-2026-83537-wp_express_checkout-74df81cd-8cea-4545-86d0-eea2fdf75457.yaml
 ./poc/wordpress/CVE-2026-8385-wp_google_maps-de64e79f-0284-4d23-a18b-64554f2b188e.yaml
@@ -324624,6 +324650,7 @@
 ./poc/wordpress/wpdatatables-221a5029d9c65b4ef71ffa45fc2d40c1.yaml
 ./poc/wordpress/wpdatatables-2b80fb3b-c874-468f-860b-ea0f93bb95bd.yaml
 ./poc/wordpress/wpdatatables-2e8bcd8ff33bd1fdde476c2d897850b9.yaml
+./poc/wordpress/wpdatatables-35d37264-d5fc-4853-9076-8a02ff88954c.yaml
 ./poc/wordpress/wpdatatables-4a42efc2-b8ec-4a69-94b2-afbe3d584e55.yaml
 ./poc/wordpress/wpdatatables-546bd215-61aa-48bd-915e-7ced0128f53d.yaml
 ./poc/wordpress/wpdatatables-59b90bf9-c053-4c70-ab30-e1565a65cbce.yaml
@@ -324642,6 +324669,7 @@
 ./poc/wordpress/wpdatatables-8e42831f-844d-40dc-965e-80334aab333c.yaml
 ./poc/wordpress/wpdatatables-92e309e499e0ce4a31eac94eeb7aef59.yaml
 ./poc/wordpress/wpdatatables-9cad3174-b1af-4e23-be72-6afb2d6cea84.yaml
+./poc/wordpress/wpdatatables-b24169f5-8f41-46e3-8528-905d6fb864b8.yaml
 ./poc/wordpress/wpdatatables-bd9ea5d9dd65167f8c04a21052f2a097.yaml
 ./poc/wordpress/wpdatatables-c4831a75-9d2b-4808-8b23-f1e9750fd905.yaml
 ./poc/wordpress/wpdatatables-c77b357e-4bcd-45e2-9a84-7d299fcfdd88.yaml
@@ -324654,6 +324682,7 @@
 ./poc/wordpress/wpdatatables-e50b2bde821f493aa7aa4ebf0b8512c5.yaml
 ./poc/wordpress/wpdatatables-e9d6246845c28e3646b3ee66cb211187.yaml
 ./poc/wordpress/wpdatatables-eb3eaac76acfd53e049b45a9a63fb9db.yaml
+./poc/wordpress/wpdatatables-ef3263ce-1b0b-4b83-b5bf-f2c50a94cd94.yaml
 ./poc/wordpress/wpdatatables-fbba822b-172f-4167-bccf-4697a298178e.yaml
 ./poc/wordpress/wpdatatables-plugin-d41d8cd98f00b204e9800998ecf8427e.yaml
 ./poc/wordpress/wpdatatables-plugin.yaml
