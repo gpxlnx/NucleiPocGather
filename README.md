@@ -138,20 +138,20 @@ Agendamento diário às 09:00:
 ## Estatísticas da coleção
 
 <!-- stats:start -->
-> **Atualização dos POCs do projeto:** `2026-12-10 03:10`
+> **Atualização dos POCs do projeto:** `2026-12-11 06:04`
 
 | ID | Tag | Quantidade | Diretório | Quantidade | Severidade | Quantidade |
 |:---|:----|-----------:|:----------|-----------:|:-----------|-----------:|
-| 1 | cve | 88879 | other | 59451 | medium | 35996 |
-| 2 | wordpress | 81939 | cve | 41296 | low | 30602 |
-| 3 | wp-plugin | 75690 | wordpress | 7841 | high | 27406 |
-| 4 | candidate | 35504 | sql | 4524 | info | 27057 |
-| 5 | low | 28418 | auth | 3712 | critical | 14763 |
-| 6 | medium | 26769 | detect | 2781 | unknown | 141 |
+| 1 | cve | 89060 | other | 59560 | medium | 36007 |
+| 2 | wordpress | 82116 | cve | 41311 | low | 30705 |
+| 3 | wp-plugin | 75864 | wordpress | 7859 | high | 27459 |
+| 4 | candidate | 35669 | sql | 4539 | info | 27057 |
+| 5 | low | 28521 | auth | 3718 | critical | 14776 |
+| 6 | medium | 26779 | detect | 2781 | unknown | 141 |
 | 7 | tech | 17769 | remote_code_execution | 1711 | meduim | 19 |
-| 8 | detect | 16921 | microsoft | 1575 | informative | 17 |
-| 9 | high | 15973 | web | 1233 | hight | 15 |
-| 10 | service | 13835 | api | 1205 | cretical | 4 |
+| 8 | detect | 16921 | microsoft | 1585 | informative | 17 |
+| 9 | high | 16025 | web | 1235 | hight | 15 |
+| 10 | service | 13835 | api | 1206 | cretical | 4 |
 
-**10 diretórios, 140945 arquivos**
+**10 diretórios, 141125 arquivos**
 <!-- stats:end -->
