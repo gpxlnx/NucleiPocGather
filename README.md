@@ -138,20 +138,20 @@ Agendamento diário às 09:00:
 ## Estatísticas da coleção
 
 <!-- stats:start -->
-> **Atualização dos POCs do projeto:** `2026-12-18 18:16`
+> **Atualização dos POCs do projeto:** `2026-12-19 17:10`
 
 | ID | Tag | Quantidade | Diretório | Quantidade | Severidade | Quantidade |
 |:---|:----|-----------:|:----------|-----------:|:-----------|-----------:|
-| 1 | cve | 90172 | other | 59969 | medium | 36161 |
-| 2 | wordpress | 83094 | cve | 42018 | low | 31105 |
-| 3 | wp-plugin | 76220 | wordpress | 5755 | high | 27618 |
-| 4 | candidate | 36362 | sql | 5615 | info | 26964 |
-| 5 | low | 28848 | auth | 4802 | critical | 15141 |
-| 6 | medium | 26978 | detect | 2608 | unknown | 131 |
-| 7 | tech | 17680 | microsoft | 2481 | informative | 18 |
-| 8 | detect | 16876 | remote_code_execution | 1498 | hight | 15 |
+| 1 | cve | 90182 | other | 59974 | medium | 36164 |
+| 2 | wordpress | 83096 | cve | 42028 | low | 31105 |
+| 3 | wp-plugin | 76222 | wordpress | 5755 | high | 27626 |
+| 4 | candidate | 36362 | sql | 5615 | info | 26982 |
+| 5 | low | 28848 | auth | 4804 | critical | 15145 |
+| 6 | medium | 26978 | detect | 2622 | unknown | 131 |
+| 7 | tech | 17698 | microsoft | 2481 | informative | 18 |
+| 8 | detect | 16895 | remote_code_execution | 1498 | hight | 15 |
 | 9 | high | 16174 | web | 1150 | meduim | 6 |
 | 10 | service | 13829 | sql_injection | 958 | cretical | 4 |
 
-**10 diretórios, 142077 arquivos**
+**10 diretórios, 142110 arquivos**
 <!-- stats:end -->

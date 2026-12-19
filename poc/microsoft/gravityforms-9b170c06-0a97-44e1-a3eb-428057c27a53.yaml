@@ -1,15 +1,15 @@
-id: gravityforms-1974dabf-d8e4-48e5-a52a-4c98cc77c53e
+id: gravityforms-9b170c06-0a97-44e1-a3eb-428057c27a53
 
 info:
   name: >
-    Gravity Forms <= 3.2.2 - Unauthenticated Arbitrary File Upload to Remote Code Execution via Default API Key and Extension Bypass
+    Gravity Forms <= 3.2.2 - Unauthenticated Arbitrary File Upload via File Upload Field Extension Bypass
   author: topscoder
   severity: critical
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/1974dabf-d8e4-48e5-a52a-4c98cc77c53e?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/9b170c06-0a97-44e1-a3eb-428057c27a53?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
