@@ -13881,6 +13881,7 @@
 ./poc/aws/CVE-2026-85351-fv_wordpress_flowplayer-ff826ec2-6cbe-4158-a928-227e9a31b0d3.yaml
 ./poc/aws/CVE-2026-87792-design_scuole_wordpress_theme-c3d808f8-07e7-4dcc-8a64-b0dfd6dbec27.yaml
 ./poc/aws/CVE-2026-8837-wp_iframe_geo_style_for_amazon_affiliates-030d65bb-ec5b-4d26-8f59-5db9a9005ba6.yaml
+./poc/aws/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/aws/CVE-2026-89324-basel_post_types-40a04176-cec2-4723-a5c6-23ca2ea6ef97.yaml
 ./poc/aws/CVE-2026-92549-easy_social_share_buttons3-c296e81d-e6ee-4923-8f85-346a246498a1.yaml
 ./poc/aws/CVE-2026-93904-social_web_suite-7d338b15-ec26-4239-b90a-1ea8d5ba5ce0.yaml
@@ -13895,7 +13896,7 @@
 ./poc/aws/ad-inserter-50cd45a4660c7499bdd26776bec29235.yaml
 ./poc/aws/add-replace-affiliate-links-for-amazon.yaml
 ./poc/aws/add-to-feedly-5ad842323073d55976d2396280ec299f.yaml
-./poc/aws/add_replace_affiliate_links_for_amazon-d2ded652-1cca-400b-80ca-2aab1a1def8b_1.yaml
+./poc/aws/add_replace_affiliate_links_for_amazon-d2ded652-1cca-400b-80ca-2aab1a1def8b.yaml
 ./poc/aws/addon-elements-for-elementor-page-builder-0158c147ec28e96d42adbfc0db856193.yaml
 ./poc/aws/admin_site_enhancements_pro-ac07cc53-311d-465e-a00f-8aa37fec2ad9.yaml
 ./poc/aws/adobe-aem-default-credentials3.yaml
@@ -14417,7 +14418,7 @@
 ./poc/aws/cloudfront-csp-bypass.yaml
 ./poc/aws/cloudfront-csp-bypass_1.yaml
 ./poc/aws/cloudfront-custom-certificates.yaml
-./poc/aws/cloudfront-custom-certificates_2.yaml
+./poc/aws/cloudfront-custom-certificates_1.yaml
 ./poc/aws/cloudfront-geo-restriction.yaml
 ./poc/aws/cloudfront-geo-restriction_3.yaml
 ./poc/aws/cloudfront-insecure-protocol.yaml
@@ -18506,6 +18507,7 @@
 ./poc/cross_site_request_forgery/csrfguard-detect_1.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_2.yaml
 ./poc/cross_site_request_forgery/csrfguard-detect_3.yaml
+./poc/cross_site_request_forgery/django-debug-exposure-csrf.yaml
 ./poc/cross_site_request_forgery/drupal_module-cloud-csrf.yaml
 ./poc/cross_site_request_forgery/hidden-csrf-token.yaml
 ./poc/cross_site_request_forgery/insecure-csrf-token-password-change.yaml
@@ -55235,7 +55237,6 @@
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
 ./poc/cve/CVE-2020-24900.yaml
-./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
 ./poc/cve/CVE-2020-24902_2.yaml
@@ -64265,6 +64266,7 @@
 ./poc/cve/CVE-2021-3019_2.yaml
 ./poc/cve/CVE-2021-3019_4.yaml
 ./poc/cve/CVE-2021-3019_5.yaml
+./poc/cve/CVE-2021-30203.yaml
 ./poc/cve/CVE-2021-30213-6048.yaml
 ./poc/cve/CVE-2021-30213.yaml
 ./poc/cve/CVE-2021-30213_1.yaml
@@ -64495,6 +64497,7 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
+./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6139.yaml
@@ -93835,9 +93838,7 @@
 ./poc/cve/CVE-2023-40748.yaml
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
-./poc/cve/CVE-2023-40750.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
-./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
 ./poc/cve/CVE-2023-40752.yaml
 ./poc/cve/CVE-2023-40752_1.yaml
@@ -122139,7 +122140,6 @@
 ./poc/cve/CVE-2024-4535_1.yaml
 ./poc/cve/CVE-2024-45388.yaml
 ./poc/cve/CVE-2024-45388_1.yaml
-./poc/cve/CVE-2024-45409.yaml
 ./poc/cve/CVE-2024-4541-a13821acc4717443a1924b4c9fcddcab.yaml
 ./poc/cve/CVE-2024-4541-custom_product_list_table-4c046e0c-32d2-47d1-9890-d05d69217161.yaml
 ./poc/cve/CVE-2024-4541.yaml
@@ -157178,6 +157178,7 @@
 ./poc/cve/CVE-2026-44338.yaml
 ./poc/cve/CVE-2026-44343.yaml
 ./poc/cve/CVE-2026-44373.yaml
+./poc/cve/CVE-2026-44381.yaml
 ./poc/cve/CVE-2026-44478.yaml
 ./poc/cve/CVE-2026-44551.yaml
 ./poc/cve/CVE-2026-44572.yaml
@@ -158555,6 +158556,7 @@
 ./poc/cve/CVE-2026-6495-ajax_load_more-1baa699e-b071-490c-b932-2dea603165e1.yaml
 ./poc/cve/CVE-2026-6495.yaml
 ./poc/cve/CVE-2026-6498-restaurant_reservations-8ee08aac-7bcc-4809-a5aa-7b95ed736f19.yaml
+./poc/cve/CVE-2026-65014.yaml
 ./poc/cve/CVE-2026-6504-royal_elementor_addons-ed86e902-7637-481d-9005-7025187ba200.yaml
 ./poc/cve/CVE-2026-6506-infusedwoopro-6363b693-91b8-41cb-b13a-df6fdf9402c5.yaml
 ./poc/cve/CVE-2026-6510-infusedwoopro-08cb8ba1-1976-438b-8e0b-0a8be08aad6c.yaml
@@ -168427,7 +168429,6 @@
 ./poc/debug/django-debug-exposure-7029_1.yaml
 ./poc/debug/django-debug-exposure-7030.yaml
 ./poc/debug/django-debug-exposure-7031.yaml
-./poc/debug/django-debug-exposure-csrf.yaml
 ./poc/debug/django-debug-exposure.yaml
 ./poc/debug/django-debug-toolbar.yaml
 ./poc/debug/django-debug-v2.yaml
@@ -168506,6 +168507,7 @@
 ./poc/debug/magento-debug-log-exposure.yaml
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
+./poc/debug/npm-debug-log.yaml
 ./poc/debug/npm-debug-log_1.yaml
 ./poc/debug/php-debug-bar-9504.yaml
 ./poc/debug/php-debug-bar-9505.yaml
@@ -187628,7 +187630,6 @@
 ./poc/nodejs/CVE-2026-75961-nex_forms_express_wp_form_builder-5d132ef1-a538-4be6-9031-2271d421f5bd.yaml
 ./poc/nodejs/CVE-2026-83533-wp_express_checkout-9a860fc9-3ee6-4eb6-9cb3-a14e5de5bb3b.yaml
 ./poc/nodejs/CVE-2026-83537-wp_express_checkout-74df81cd-8cea-4545-86d0-eea2fdf75457.yaml
-./poc/nodejs/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/nodejs/CVE-2026-9017-nex_forms_express_wp_form_builder-0af9df66-8d82-4ae8-85a1-656d8ea40a7a.yaml
 ./poc/nodejs/CVE-2026-90962-webp_express-0e47b7f2-78cb-49b0-96ff-d922b284150e.yaml
 ./poc/nodejs/CVE-2026-93901-optima_express-8ba63df6-ae71-4320-bb82-87d6e17cc47d.yaml
@@ -187928,7 +187929,6 @@
 ./poc/nodejs/npm-cli-metrics-json_1_1.yaml
 ./poc/nodejs/npm-cli-metrics-json_2.yaml
 ./poc/nodejs/npm-cli-metrics-json_3.yaml
-./poc/nodejs/npm-debug-log.yaml
 ./poc/nodejs/npm-log-file-9140.yaml
 ./poc/nodejs/npm-log-file-9141.yaml
 ./poc/nodejs/npm-log-file.yaml
@@ -217475,6 +217475,7 @@
 ./poc/other/catch_themes_demo_import-c7f10f62-98cf-4629-9a48-59a42490276d.yaml
 ./poc/other/catch_under_construction-ba5656b9-615d-4764-974a-301d3dd748e8.yaml
 ./poc/other/catchclaw.example.yaml
+./poc/other/catchclaw.plugin.example.yaml
 ./poc/other/catchers-helpdesk-09712df89f849ba85b08f5f0deb0865b.yaml
 ./poc/other/catchers-helpdesk.yaml
 ./poc/other/catchers-helpdesk_1.yaml
@@ -310200,7 +310201,7 @@
 ./poc/ssh/ssh-weak-public-key_2.yaml
 ./poc/ssh/ssh-weak-public-key_3.yaml
 ./poc/ssh/ssh-weakkey-exchange-algo.yaml
-./poc/ssh/ssh-weakkey-exchange-algo_1.yaml
+./poc/ssh/ssh-weakkey-exchange-algo_1_3.yaml
 ./poc/ssh/ssh-weakkey-exchange-algo_2.yaml
 ./poc/ssh/ssh-weakkey-exchange-algo_3.yaml
 ./poc/ssh/ssh-workflow.yaml
