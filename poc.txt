@@ -14608,7 +14608,6 @@
 ./poc/aws/events_manager-ee4e08e0-25b7-47b2-9ec2-de93afc437a6.yaml
 ./poc/aws/exclusive_addons_for_elementor-a8c547cc-2820-4138-b042-a0ec2e7f2fca.yaml
 ./poc/aws/export-wp-page-to-static-html-07280551ec2a76bf9019633ab6892dcf.yaml
-./poc/aws/express-shop-0ea495b50daeb59a898a0ab0f191ec21.yaml
 ./poc/aws/fable-extra-79541eec26452f0149ecd266cecce702.yaml
 ./poc/aws/facebook-messenger-customer-chat-8ec2aa7fe3bc373897c9dd77673107f0.yaml
 ./poc/aws/facebook_page_photo_gallery-4f23bec2-6079-41f6-99c1-80b0b47797ce.yaml
@@ -55237,6 +55236,7 @@
 ./poc/cve/CVE-2020-24877.yaml
 ./poc/cve/CVE-2020-24881.yaml
 ./poc/cve/CVE-2020-24900.yaml
+./poc/cve/CVE-2020-24901.yaml
 ./poc/cve/CVE-2020-24902.yaml
 ./poc/cve/CVE-2020-24902_1.yaml
 ./poc/cve/CVE-2020-24902_2.yaml
@@ -64266,7 +64266,6 @@
 ./poc/cve/CVE-2021-3019_2.yaml
 ./poc/cve/CVE-2021-3019_4.yaml
 ./poc/cve/CVE-2021-3019_5.yaml
-./poc/cve/CVE-2021-30203.yaml
 ./poc/cve/CVE-2021-30213-6048.yaml
 ./poc/cve/CVE-2021-30213.yaml
 ./poc/cve/CVE-2021-30213_1.yaml
@@ -93839,6 +93838,7 @@
 ./poc/cve/CVE-2023-40749.yaml
 ./poc/cve/CVE-2023-40749_1.yaml
 ./poc/cve/CVE-2023-40750_1.yaml
+./poc/cve/CVE-2023-40751.yaml
 ./poc/cve/CVE-2023-40751_1.yaml
 ./poc/cve/CVE-2023-40752.yaml
 ./poc/cve/CVE-2023-40752_1.yaml
@@ -122140,6 +122140,7 @@
 ./poc/cve/CVE-2024-4535_1.yaml
 ./poc/cve/CVE-2024-45388.yaml
 ./poc/cve/CVE-2024-45388_1.yaml
+./poc/cve/CVE-2024-45409.yaml
 ./poc/cve/CVE-2024-4541-a13821acc4717443a1924b4c9fcddcab.yaml
 ./poc/cve/CVE-2024-4541-custom_product_list_table-4c046e0c-32d2-47d1-9890-d05d69217161.yaml
 ./poc/cve/CVE-2024-4541.yaml
@@ -154565,6 +154566,7 @@
 ./poc/cve/CVE-2026-22683.yaml
 ./poc/cve/CVE-2026-2269-uncanny_automator-80848de3-a772-4078-aa04-29e1d6e3ff73.yaml
 ./poc/cve/CVE-2026-22739.yaml
+./poc/cve/CVE-2026-22765.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7.yaml
 ./poc/cve/CVE-2026-22777.yaml
 ./poc/cve/CVE-2026-22778.yaml
@@ -158147,6 +158149,7 @@
 ./poc/cve/CVE-2026-5920-bold_page_builder-629fee36-1fea-4a4d-acc2-9ba18d0b6487.yaml
 ./poc/cve/CVE-2026-5924-getwid-a0db9693-df56-44d3-9167-c21e868c3f88.yaml
 ./poc/cve/CVE-2026-59309.yaml
+./poc/cve/CVE-2026-59310.yaml
 ./poc/cve/CVE-2026-5934-wp_rocket-3560bf50-2190-4469-9d92-b6b59f118324.yaml
 ./poc/cve/CVE-2026-59509.yaml
 ./poc/cve/CVE-2026-59511-exclusive_addons_for_elementor-e0204832-4d1e-42af-8a1f-7610bed98111.yaml
@@ -168298,7 +168301,7 @@
 ./poc/debug/atec_debug-99fc02ea-5399-4ff2-a5f9-27878cadf40d.yaml
 ./poc/debug/azure-appservice-remote-debugging-enabled.yaml
 ./poc/debug/azure-appservice-remote-debugging-enabled_1.yaml
-./poc/debug/bitrix-debug-file_1.yaml
+./poc/debug/bitrix-debug-file.yaml
 ./poc/debug/blockchain-rpc-debug-exposure.yaml
 ./poc/debug/blockchain-rpc-debug-exposure_1.yaml
 ./poc/debug/bottle-debug.yaml
@@ -168507,8 +168510,6 @@
 ./poc/debug/magento-debug-log-exposure.yaml
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
-./poc/debug/npm-debug-log.yaml
-./poc/debug/npm-debug-log_1.yaml
 ./poc/debug/php-debug-bar-9504.yaml
 ./poc/debug/php-debug-bar-9505.yaml
 ./poc/debug/php-debug-bar-9506.yaml
@@ -187732,6 +187733,7 @@
 ./poc/nodejs/express-pay.yaml
 ./poc/nodejs/express-pay_1.yaml
 ./poc/nodejs/express-shop-03a76e2497e7380342a3ee5d75d5a841.yaml
+./poc/nodejs/express-shop-0ea495b50daeb59a898a0ab0f191ec21.yaml
 ./poc/nodejs/express-shop-0ea495b50daeb59a898a0ab0f191ec21_2.yaml
 ./poc/nodejs/express-shop-17403182f69d681f8e4652528824963f.yaml
 ./poc/nodejs/express-shop-d41d8cd98f00b204e9800998ecf8427e.yaml
@@ -187929,6 +187931,8 @@
 ./poc/nodejs/npm-cli-metrics-json_1_1.yaml
 ./poc/nodejs/npm-cli-metrics-json_2.yaml
 ./poc/nodejs/npm-cli-metrics-json_3.yaml
+./poc/nodejs/npm-debug-log.yaml
+./poc/nodejs/npm-debug-log_1.yaml
 ./poc/nodejs/npm-log-file-9140.yaml
 ./poc/nodejs/npm-log-file-9141.yaml
 ./poc/nodejs/npm-log-file.yaml
@@ -286907,6 +286911,7 @@
 ./poc/other/wxsync_1.yaml
 ./poc/other/wygk-product.yaml
 ./poc/other/wykop.yaml
+./poc/other/wyse_management_suite.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66.yaml
 ./poc/other/wysija-newsletters-1567e07412dc96132cb46c30959fb2c1.yaml
 ./poc/other/wysija-newsletters-39c6eeac07414751a968dd7416d37061.yaml
@@ -296348,7 +296353,6 @@
 ./poc/sap/sap-router_3.yaml
 ./poc/sap/sap-router_4.yaml
 ./poc/sap/sap-router_5.yaml
-./poc/sap/sap-sensitive-information-disclosure.yaml
 ./poc/sap/sap-spartacus-detect.yaml
 ./poc/sap/sap-spartacus-detect_1.yaml
 ./poc/sap/sap-spartacus-detect_2.yaml
@@ -297450,6 +297454,7 @@
 ./poc/sensitive/joomla-sensitive-config.yaml
 ./poc/sensitive/owasp-wstg-athn-06-browser-cache-sensitive.yaml
 ./poc/sensitive/owasp-wstg-conf-03-sensitive-file-extensions.yaml
+./poc/sensitive/sap-sensitive-information-disclosure.yaml
 ./poc/sensitive/sensitive-chinese-words-scanner.yaml
 ./poc/sensitive/sensitive-config-exposure.yaml
 ./poc/sensitive/sensitive-config-files-disclosure.yaml
