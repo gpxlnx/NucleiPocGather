@@ -1,15 +1,15 @@
-id: sunshine_photo_cart-f0d3915f-56ab-441f-9283-86ca6304f9a7
+id: sunshine_photo_cart-c11064b3-2e6c-41a3-91fc-dbad57ee8e52
 
 info:
   name: >
-    Sunshine Photo Cart <= 3.8.3 - Missing Authorization to Unauthenticated Read All Private Posts via 'user_has_cap' Filter
+    Sunshine Photo Cart <= 3.8.3 - Unauthenticated Stored Cross-Site Scripting via 'sunshine_stripe_log_payment' AJAX Action
   author: topscoder
   severity: high
   description: >
     
   reference:
     - https://github.com/topscoder/nuclei-wordfence-cve
-    - https://www.wordfence.com/threat-intel/vulnerabilities/id/f0d3915f-56ab-441f-9283-86ca6304f9a7?source=api-scan
+    - https://www.wordfence.com/threat-intel/vulnerabilities/id/c11064b3-2e6c-41a3-91fc-dbad57ee8e52?source=api-scan
   classification:
     cvss-metrics: 
     cvss-score: 
