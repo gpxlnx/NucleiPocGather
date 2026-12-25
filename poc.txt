@@ -13883,6 +13883,7 @@
 ./poc/aws/CVE-2026-85351-fv_wordpress_flowplayer-ff826ec2-6cbe-4158-a928-227e9a31b0d3.yaml
 ./poc/aws/CVE-2026-87792-design_scuole_wordpress_theme-c3d808f8-07e7-4dcc-8a64-b0dfd6dbec27.yaml
 ./poc/aws/CVE-2026-8837-wp_iframe_geo_style_for_amazon_affiliates-030d65bb-ec5b-4d26-8f59-5db9a9005ba6.yaml
+./poc/aws/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/aws/CVE-2026-89324-basel_post_types-40a04176-cec2-4723-a5c6-23ca2ea6ef97.yaml
 ./poc/aws/CVE-2026-92549-easy_social_share_buttons3-c296e81d-e6ee-4923-8f85-346a246498a1.yaml
 ./poc/aws/CVE-2026-93904-social_web_suite-7d338b15-ec26-4239-b90a-1ea8d5ba5ce0.yaml
@@ -14577,7 +14578,6 @@
 ./poc/aws/ec2-unrestricted-smtp.yaml
 ./poc/aws/ec2-unrestricted-smtp_3.yaml
 ./poc/aws/ec2-unrestricted-ssh.yaml
-./poc/aws/ec2-unrestricted-ssh_3.yaml
 ./poc/aws/ec2-unrestricted-telnet.yaml
 ./poc/aws/ec2-unrestricted-telnet_3.yaml
 ./poc/aws/ecommerce_product_catalog-3513ec24-0b1b-4528-9f89-eee5654e4e98.yaml
@@ -19044,6 +19044,7 @@
 ./poc/cve/CVE-2004-2687_7.yaml
 ./poc/cve/CVE-2004-2687_8.yaml
 ./poc/cve/CVE-2004-2687_9.yaml
+./poc/cve/CVE-2005-0850.yaml
 ./poc/cve/CVE-2005-0850_1.yaml
 ./poc/cve/CVE-2005-0850_10.yaml
 ./poc/cve/CVE-2005-0850_11.yaml
@@ -64496,7 +64497,6 @@
 ./poc/cve/CVE-2021-32305_3.yaml
 ./poc/cve/CVE-2021-32305_4.yaml
 ./poc/cve/CVE-2021-3239.yaml
-./poc/cve/CVE-2021-32478.yaml
 ./poc/cve/CVE-2021-32605.yaml
 ./poc/cve/CVE-2021-32615.yaml
 ./poc/cve/CVE-2021-32618-6139.yaml
@@ -144399,6 +144399,7 @@
 ./poc/cve/CVE-2025-5804-case_theme_user-abdd0f26-906f-43ac-9524-d072bb7bbf48.yaml
 ./poc/cve/CVE-2025-5804.yaml
 ./poc/cve/CVE-2025-58044.yaml
+./poc/cve/CVE-2025-58045.yaml
 ./poc/cve/CVE-2025-5805-electron-7192ec68-1903-498b-a142-b3be4c9544b1.yaml
 ./poc/cve/CVE-2025-5807-gwolle_gb-956f86c5-05af-41c3-a779-5b25f62122dd.yaml
 ./poc/cve/CVE-2025-5807.yaml
@@ -152566,6 +152567,7 @@
 ./poc/cve/CVE-2026-141108-compath_choir_rehearsal-bbbfcaf2-c861-4808-a79a-607093f0a660.yaml
 ./poc/cve/CVE-2026-141109-twincart_generic_file_feed-41629d18-4efd-423e-bfb9-d058a5d0719e.yaml
 ./poc/cve/CVE-2026-141270-serbian_transliteration-71512077-480d-41b1-9616-0800f80a31d8.yaml
+./poc/cve/CVE-2026-141275.yaml
 ./poc/cve/CVE-2026-141314-zephyr_project_manager-1ea89e31-2cc0-4801-bee6-8752dc4861fd.yaml
 ./poc/cve/CVE-2026-141366-dokan_lite-14c2d231-0c44-489c-9468-a98b197a95df.yaml
 ./poc/cve/CVE-2026-141368-advanced_product_fields_for_woocommerce-86c040cc-b5b5-486a-b99b-3d0723ed6e4e.yaml
@@ -168623,6 +168625,7 @@
 ./poc/debug/magento-debug-log-exposure.yaml
 ./poc/debug/mail_debug_for_woocommerce-04419d7c-e74e-4c64-a04e-58fcf9f6059d.yaml
 ./poc/debug/milvus-expr-debug-by-dev-rce.yaml
+./poc/debug/npm-debug-log.yaml
 ./poc/debug/npm-debug-log_1.yaml
 ./poc/debug/php-debug-bar-9504.yaml
 ./poc/debug/php-debug-bar-9505.yaml
@@ -187751,7 +187754,6 @@
 ./poc/nodejs/CVE-2026-75961-nex_forms_express_wp_form_builder-5d132ef1-a538-4be6-9031-2271d421f5bd.yaml
 ./poc/nodejs/CVE-2026-83533-wp_express_checkout-9a860fc9-3ee6-4eb6-9cb3-a14e5de5bb3b.yaml
 ./poc/nodejs/CVE-2026-83537-wp_express_checkout-74df81cd-8cea-4545-86d0-eea2fdf75457.yaml
-./poc/nodejs/CVE-2026-8893-wp_stripe_express-1a7dbb82-b484-4b86-b8dc-7a1e7291dec2.yaml
 ./poc/nodejs/CVE-2026-9017-nex_forms_express_wp_form_builder-0af9df66-8d82-4ae8-85a1-656d8ea40a7a.yaml
 ./poc/nodejs/CVE-2026-90962-webp_express-0e47b7f2-78cb-49b0-96ff-d922b284150e.yaml
 ./poc/nodejs/CVE-2026-93901-optima_express-8ba63df6-ae71-4320-bb82-87d6e17cc47d.yaml
@@ -188051,7 +188053,6 @@
 ./poc/nodejs/npm-cli-metrics-json_1_1.yaml
 ./poc/nodejs/npm-cli-metrics-json_2.yaml
 ./poc/nodejs/npm-cli-metrics-json_3.yaml
-./poc/nodejs/npm-debug-log.yaml
 ./poc/nodejs/npm-log-file-9140.yaml
 ./poc/nodejs/npm-log-file-9141.yaml
 ./poc/nodejs/npm-log-file.yaml
@@ -310282,6 +310283,7 @@
 ./poc/ssh/disable-ssh-forwarding.yaml
 ./poc/ssh/disable-ssh-protocol-1.yaml
 ./poc/ssh/dubnium-sshopenssl-malware-hash.yaml
+./poc/ssh/ec2-unrestricted-ssh_3.yaml
 ./poc/ssh/enable-ssh-privilege-separation.yaml
 ./poc/ssh/eol-openssh-debian.yaml
 ./poc/ssh/eol-openssh-debian_1.yaml
