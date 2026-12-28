@@ -1,4 +1,4 @@
-id: scs-landfill-control
+id: landfill-remote-monitoring-control
 
 info:
   name: SCS Landfill Remote Monitoring Control
@@ -21,6 +21,6 @@ requests:
           - 200
       - type: word
         words:
-          - "<title>Log in to SCS RMCÂ®</title>"
-          - "SCS RMCÂ®</div>"
+          - "<title>Log in to SCS RMC®</title>"
+          - "SCS RMC®</div>"
         condition: and
